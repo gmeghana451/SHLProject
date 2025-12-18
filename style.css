@@ -1,0 +1,19 @@
+body {
+    font-family: Arial;
+    padding: 40px;
+}
+
+input {
+    width: 400px;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.result-box {
+    margin-top: 20px;
+}
